@@ -1,12 +1,12 @@
 {
   "kpis": {
-    "ai_visibility_index": 75.1,
+    "ai_visibility_index": 75.2,
     "citation_rate": 47.7,
-    "mention_count": 18,
-    "sentiment_score": 73.4,
-    "referral_traffic": 4161,
-    "structural_health": 82.1,
-    "record_date": "2026-12-08"
+    "mention_count": 22,
+    "sentiment_score": 80.9,
+    "referral_traffic": 6338,
+    "structural_health": 80.8,
+    "record_date": "2026-12-09"
   },
   "kpis_real": {
     "ai_visibility_index": 20.6,
@@ -15,16 +15,16 @@
     "sentiment_score": 68.8,
     "referral_traffic": 0,
     "structural_health": 100.0,
-    "record_date": "2026-12-08"
+    "record_date": "2026-12-09"
   },
   "kpi_changes": {
-    "visibility_change": 2.5,
-    "citation_change": 0.6,
-    "mention_change": 21,
-    "sentiment_change": -4.0,
-    "traffic_change": 18.3,
-    "health_change": -2.5,
-    "comparison_period": "2026-11-24 ~ 2026-12-08"
+    "visibility_change": 2.2,
+    "citation_change": 0.3,
+    "mention_change": 3,
+    "sentiment_change": 2.0,
+    "traffic_change": 3.3,
+    "health_change": 2.3,
+    "comparison_period": "2026-11-25 ~ 2026-12-09"
   },
   "kpi_changes_real": {
     "visibility_change": 0,
@@ -33,11 +33,11 @@
     "sentiment_change": 0,
     "traffic_change": 0,
     "health_change": 0,
-    "comparison_period": "2026-11-24 ~ 2026-12-08"
+    "comparison_period": "2026-11-25 ~ 2026-12-09"
   },
   "trend": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "avg_visibility": 20.6,
       "avg_citation_rate": 0.0,
       "total_mentions": 0,
@@ -50,20 +50,20 @@
     {
       "platform": "chatgpt",
       "platform_name": "ChatGPT",
-      "date": "2026-12-08",
-      "visibility_score": 92.0,
-      "citation_rate": 61.1,
-      "mention_count": 2,
-      "avg_sentiment": 0.482,
-      "referral_traffic": 659,
-      "authority_score": 92.4,
-      "freshness_score": 91.6,
+      "date": "2026-12-09",
+      "visibility_score": 92.6,
+      "citation_rate": 61.7,
+      "mention_count": 5,
+      "avg_sentiment": 0.503,
+      "referral_traffic": 1293,
+      "authority_score": 90.4,
+      "freshness_score": 95.5,
       "data_source": "demo"
     },
     {
       "platform": "deepseek",
       "platform_name": "DeepSeek",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "visibility_score": 20.6,
       "citation_rate": 0.0,
       "mention_count": 0,
@@ -76,53 +76,53 @@
     {
       "platform": "doubao",
       "platform_name": "豆包",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "visibility_score": 100.0,
-      "citation_rate": 67.9,
-      "mention_count": 5,
-      "avg_sentiment": 0.789,
-      "referral_traffic": 1022,
-      "authority_score": 81.4,
-      "freshness_score": 99.1,
+      "citation_rate": 67.5,
+      "mention_count": 6,
+      "avg_sentiment": 0.878,
+      "referral_traffic": 1410,
+      "authority_score": 69.8,
+      "freshness_score": 93.1,
       "data_source": "demo"
     },
     {
       "platform": "kimi",
       "platform_name": "Kimi",
-      "date": "2026-12-08",
-      "visibility_score": 79.9,
-      "citation_rate": 52.6,
-      "mention_count": 5,
-      "avg_sentiment": 0.428,
-      "referral_traffic": 317,
-      "authority_score": 70.5,
-      "freshness_score": 95.1,
+      "date": "2026-12-09",
+      "visibility_score": 79.6,
+      "citation_rate": 52.3,
+      "mention_count": 4,
+      "avg_sentiment": 0.837,
+      "referral_traffic": 1384,
+      "authority_score": 81.5,
+      "freshness_score": 89.5,
       "data_source": "demo"
     },
     {
       "platform": "perplexity",
       "platform_name": "Perplexity",
-      "date": "2026-12-08",
-      "visibility_score": 71.0,
-      "citation_rate": 46.1,
-      "mention_count": 3,
-      "avg_sentiment": 0.301,
-      "referral_traffic": 883,
-      "authority_score": 69.4,
-      "freshness_score": 97.2,
+      "date": "2026-12-09",
+      "visibility_score": 73.4,
+      "citation_rate": 48.5,
+      "mention_count": 4,
+      "avg_sentiment": 0.635,
+      "referral_traffic": 817,
+      "authority_score": 71.3,
+      "freshness_score": 91.2,
       "data_source": "demo"
     },
     {
       "platform": "wenxin",
       "platform_name": "文心一言",
-      "date": "2026-12-08",
-      "visibility_score": 87.3,
-      "citation_rate": 58.5,
+      "date": "2026-12-09",
+      "visibility_score": 84.8,
+      "citation_rate": 56.0,
       "mention_count": 3,
-      "avg_sentiment": 0.433,
-      "referral_traffic": 1280,
-      "authority_score": 78.7,
-      "freshness_score": 94.5,
+      "avg_sentiment": 0.475,
+      "referral_traffic": 1434,
+      "authority_score": 72.0,
+      "freshness_score": 86.8,
       "data_source": "demo"
     }
   ],
@@ -138,7 +138,7 @@
       "authority_level": "A",
       "data_freshness": "实时",
       "status": "优秀",
-      "last_updated": "2026-12-08T14:23:16.137830",
+      "last_updated": "2026-12-09T16:29:00.679861",
       "data_source": "demo"
     },
     {
@@ -152,7 +152,7 @@
       "authority_level": "A",
       "data_freshness": "实时",
       "status": "优秀",
-      "last_updated": "2026-12-08T14:23:16.085960",
+      "last_updated": "2026-12-09T16:29:00.621025",
       "data_source": "demo"
     },
     {
@@ -166,7 +166,7 @@
       "authority_level": "B+",
       "data_freshness": "24h",
       "status": "良好",
-      "last_updated": "2026-12-08T14:23:16.193919",
+      "last_updated": "2026-12-09T16:29:00.731612",
       "data_source": "demo"
     },
     {
@@ -180,7 +180,7 @@
       "authority_level": "B+",
       "data_freshness": "24h",
       "status": "良好",
-      "last_updated": "2026-12-08T14:23:16.246157",
+      "last_updated": "2026-12-09T16:29:00.832277",
       "data_source": "demo"
     },
     {
@@ -194,7 +194,7 @@
       "authority_level": "B",
       "data_freshness": "24h",
       "status": "待优化",
-      "last_updated": "2026-12-08T14:23:16.298022",
+      "last_updated": "2026-12-09T16:29:00.996353",
       "data_source": "demo"
     },
     {
@@ -208,11 +208,11 @@
       "authority_level": "A",
       "data_freshness": "实时",
       "status": "待优化",
-      "last_updated": "2026-12-08T14:23:15.672446",
+      "last_updated": "2026-12-09T16:29:00.141524",
       "data_source": "real"
     }
   ],
-  "exported_at": "2026-12-08T14:23:16.312007",
+  "exported_at": "2026-12-09T16:29:01.008098",
   "data_quality": {
     "real_platforms": [
       "deepseek"
